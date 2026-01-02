@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Calculate Perimeter of Rectangle</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: antiquewhite;
+        }
+
+        .card{
+            width: fit-content;
+            margin: 50px auto;
+            padding: 20px 40px;
+            border-radius: 10px;
+            background-color: bisque;
+            border: 2px sandybrown;
+        }
+
+        .user-input {
+            display: block;
+            margin: 10px auto;
+            font-size: 20px;
+            border: none;
+            border-radius: 15px;
+            padding: 5px 20px;
+        }
+
+        .user-input :focus{
+            outline: none;
+        }
+        
+        .btn-containerr {
+            border: none;
+            border-radius: 15px;
+            padding: 3px 20px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+
+        .btn-containerr {
+            display:flex;
+            justify-content: center;
+        }
+    </style>
+    </head>
+    <body>
+        <div class="card">
+            <input
+            type="text"
+            class="user-input"
+            placeholder="Enter length"
+            id="length"
+            />
+
+            <input
+            type="text"
+            class="user-input"
+            placeholder="Enter breadth"
+            id="breadth"
+            />
+
+            <p id="result"></p>
+
+            <div class="btn-container">
+                <button class="btn btn-calculate" onclick="calculate()">calculate</button>
+                <button class="btn btn-clear" onclick="clear()">clear</button>
+            </div>
+            
+             <script>
+                function calculate() {
+
+                    const inputElement1 = document.getElementById("length");
+                    const inputElement2 = document.getElementById("breadth");
+                    const resultElement = document.getElementById("result");
+
+                    const length = parseInt(inputElement1.value);
+            const breadth = parseInt(inputElement2.value);
+
+            const perimeter = 2 * (length + breadth);
+
+            resultElement.innerText = "Perimeter = " + perimeter;               
+                }
+                function clearInputs(){
+                    const inputElement1 = document.getElementById("length");
+                    const inputElement2 = document.getElementById("breadth");
+                    const resultElement = document.getElementById("result");
+                }
+
+                inputElement1.value = "";
+                inputElement2.value = "";
+                resultElement.innerText = "";
+             </script>
+        
+    </body>
+</html>
